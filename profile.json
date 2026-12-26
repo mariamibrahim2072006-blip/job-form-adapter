@@ -3,8 +3,14 @@
     "first_name": "Nour",
     "last_name": "Adel",
     "email": "nour.adel.demo@example.com",
-    "phone": { "dial_country": "Egypt", "national": "1000000000" },
-    "location": { "city": "Cairo", "country": "Egypt" },
+    "phone": {
+      "dial_country": "Egypt",
+      "national": "1000000000"
+    },
+    "location": {
+      "city": "Cairo",
+      "country": "Egypt"
+    },
     "links": {
       "linkedin": "https://www.linkedin.com/in/nour-adel-demo",
       "github": "https://github.com/nour-adel-demo",
@@ -12,8 +18,8 @@
       "website": "https://nour-adel-demo.vercel.app"
     },
     "files": {
-      "resume": "assets/Nour-Adel-CV.pdf",
-      "cover_letter": "assets/Nour-Adel-Cover-Letter.pdf"
+      "resume": "Nour-Adel-CV.pdf",
+      "cover_letter": "Nour-Adel-Cover-Letter.pdf"
     }
   },
   "answers": {
@@ -22,7 +28,12 @@
     "work_authorization": "I am not authorized to work in the country and need visa support",
     "lives_in_listed_us_states": "No",
     "heard_about_role": "LinkedIn",
-    "salary_expectation": ""
+    "salary_expectation": "",
+    "why_this_role": "I build React interfaces on top of Node and Postgres, and the part I enjoy most is making a product feel fast and obvious. This role is the same work at a much higher bar, on a product used by other engineers, and I would rather learn that bar early than keep shipping small sites on my own.",
+    "earliest_start": "4 weeks from offer",
+    "open_to_relocation": "Yes",
+    "interviewed_before": "No",
+    "personal_preferences": ""
   },
   "consent": {
     "privacy_notice": false,

@@ -24,7 +24,7 @@ One form, one profile. No dashboard, no bot.
 ```bash
 npm install
 npx playwright install chrome      # or point executablePath at a local Chrome
-node src/run.js --url "https://job-boards.greenhouse.io/vercel/jobs/6288853004"
+node run.js --url "https://job-boards.greenhouse.io/vercel/jobs/6288853004"
 ```
 
 Flags: `--url`, `--out` (default `out/`), `--headless false`, `--slow` (typing
@@ -84,10 +84,10 @@ profile → 0 submitted, 0 failed.
 ```
 profile.json      candidate data the adapter fills from
 schema.json       the fixed internal schema
-src/extract.js    reads the live form
-src/map.js        field -> schema rules
-src/fill.js       writes values, never submits
-src/report.js     renders the run report
-src/run.js        runs the steps and writes out/
-assets/           demo resume and cover letter (generated)
+extract.js        reads the live form
+map.js            field -> schema rules
+fill.js           writes values, never submits
+report.js         renders the run report
+run.js            runs the steps and writes out/
+Nour-Adel-*.pdf   fictional demo resume and cover letter
 ```
