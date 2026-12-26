@@ -17,7 +17,8 @@ const arg = (name, dflt) => {
 };
 
 const URL_ARG = arg('url', 'https://job-boards.greenhouse.io/vercel/jobs/6288853004');
-const OUT = path.join(ROOT, arg('out', 'out'));
+const outArg = arg('out', 'out');
+const OUT = path.isAbsolute(outArg) ? outArg : path.join(ROOT, outArg);
 const HEADLESS = arg('headless', 'true') !== 'false';
 const SLOW = Number(arg('slow', '35'));
 
