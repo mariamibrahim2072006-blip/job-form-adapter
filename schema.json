@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "description": "Fixed internal candidate schema. Every application form is mapped onto this shape; the form's own field names never leak past the mapper.",
+  "fields": {
+    "candidate.first_name":              { "type": "string", "required": true },
+    "candidate.last_name":               { "type": "string", "required": true },
+    "candidate.email":                   { "type": "email",  "required": true },
+    "candidate.phone.dial_country":      { "type": "string", "required": true },
+    "candidate.phone.national":          { "type": "string", "required": true },
+    "candidate.location.city":           { "type": "string", "required": false },
+    "candidate.links.linkedin":          { "type": "url",    "required": false },
+    "candidate.links.github":            { "type": "url",    "required": false },
+    "candidate.links.twitter":           { "type": "url",    "required": false },
+    "candidate.links.website":           { "type": "url",    "required": false },
+    "candidate.files.resume":            { "type": "file",   "required": true },
+    "candidate.files.cover_letter":      { "type": "file",   "required": false },
+    "answers.requires_visa_sponsorship": { "type": "enum",   "required": false },
+    "answers.work_authorization":        { "type": "enum",   "required": false },
+    "answers.based_in_listed_countries": { "type": "enum",   "required": false },
+    "answers.lives_in_listed_us_states": { "type": "enum",   "required": false },
+    "answers.heard_about_role":          { "type": "enum",   "required": false },
+    "answers.salary_expectation":        { "type": "string", "required": false }
+  },
+  "human_only": [
+    "consent.privacy_notice",
+    "consent.recruiting_sms",
+    "consent.accuracy_attestation"
+  ]
+}

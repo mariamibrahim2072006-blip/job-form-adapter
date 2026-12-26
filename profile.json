@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "first_name": "Nour",
+    "last_name": "Adel",
+    "email": "nour.adel.demo@example.com",
+    "phone": { "dial_country": "Egypt", "national": "1000000000" },
+    "location": { "city": "Cairo", "country": "Egypt" },
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/nour-adel-demo",
+      "github": "https://github.com/nour-adel-demo",
+      "twitter": "",
+      "website": "https://nour-adel-demo.vercel.app"
+    },
+    "files": {
+      "resume": "assets/Nour-Adel-CV.pdf",
+      "cover_letter": "assets/Nour-Adel-Cover-Letter.pdf"
+    }
+  },
+  "answers": {
+    "based_in_listed_countries": "Other",
+    "requires_visa_sponsorship": "Yes",
+    "work_authorization": "I am not authorized to work in the country and need visa support",
+    "lives_in_listed_us_states": "No",
+    "heard_about_role": "LinkedIn",
+    "salary_expectation": ""
+  },
+  "consent": {
+    "privacy_notice": false,
+    "recruiting_sms": false,
+    "accuracy_attestation": false
+  }
+}

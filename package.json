@@ -1,0 +1,13 @@
+{
+  "name": "job-form-adapter",
+  "version": "1.0.0",
+  "description": "Phase 1 adapter: read a real company application form, map its fields to one schema, fill it from a profile, stop before submit.",
+  "private": true,
+  "scripts": {
+    "run": "node src/run.js",
+    "run:vercel": "node src/run.js --url https://job-boards.greenhouse.io/vercel/jobs/6288853004"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
