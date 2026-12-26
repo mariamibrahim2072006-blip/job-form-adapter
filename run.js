@@ -9,7 +9,7 @@ const { mapFields } = require('./map');
 const { fillField } = require('./fill');
 const { render } = require('./report');
 
-const ROOT = path.resolve(__dirname, '..');
+const ROOT = __dirname;
 const argv = process.argv.slice(2);
 const arg = (name, dflt) => {
   const i = argv.indexOf('--' + name);

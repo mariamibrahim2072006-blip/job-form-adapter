@@ -2,12 +2,17 @@
 // Rules are ordered; the first match wins. Consent and attestation questions
 // deliberately map to nothing the adapter may answer.
 const RULES = [
+  { match: /gender|hispanic|veteran|disability|race|ethnicity/i,
+    target: 'demographics', policy: 'human_only' },
+  { match: /arbitration|agreement to arbitrate|ai policy for application/i,
+    target: 'consent.agreement', policy: 'human_only' },
   { match: /privacy notice|i have read and understand|acknowledge that i have read/i,
     target: 'consent.privacy_notice', policy: 'human_only' },
   { match: /consent to receive|recruiting sms|text messages from/i,
     target: 'consent.recruiting_sms', policy: 'human_only' },
   { match: /double-check|reviewed and confirmed that all the information/i,
     target: 'consent.accuracy_attestation', policy: 'human_only' },
+  { match: /timeline constraints|deadlines or timeline/i, target: 'answers.timeline_constraints' },
 
   { match: /^first name/i,            target: 'candidate.first_name' },
   { match: /^last name|^surname|^family name/i, target: 'candidate.last_name' },
@@ -28,6 +33,11 @@ const RULES = [
   { match: /live in one of the following states/i, target: 'answers.lives_in_listed_us_states' },
   { match: /hear about this role|hear about us|how did you find/i, target: 'answers.heard_about_role' },
   { match: /salary|compensation expectation|expected pay/i, target: 'answers.salary_expectation' },
+  { match: /why .*(role|anthropic|company|us)\?|why do you want|what draws you/i, target: 'answers.why_this_role' },
+  { match: /earliest .*(start|join)|when .*(start|available)/i, target: 'answers.earliest_start' },
+  { match: /open to relocation|willing to relocate/i, target: 'answers.open_to_relocation' },
+  { match: /interviewed .*before|applied .*before/i, target: 'answers.interviewed_before' },
+  { match: /personal preferences/i, target: 'answers.personal_preferences' },
 
   { match: /resume|\bcv\b/i,          target: 'candidate.files.resume', when: (f) => f.kind === 'file' },
   { match: /cover/i,                  target: 'candidate.files.cover_letter', when: (f) => f.kind === 'file' }

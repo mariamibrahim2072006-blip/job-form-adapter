@@ -114,6 +114,7 @@ async function fillField(page, field, opts) {
 
   await clickOrFocus(page, id);
   await page.fill('#' + id, '');
+  if (field.kind === 'textarea') await page.waitForTimeout(120);
   await page.keyboard.type(String(value), { delay: opts && opts.typingDelay ? opts.typingDelay : 12 });
   await page.waitForTimeout(250);
   const observed = await readBack(page, id);
